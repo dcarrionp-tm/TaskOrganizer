@@ -1,0 +1,20 @@
+{
+  "name": "js_example",
+  "version": "1.0.0",
+  "description": "task organizer website with JavaScript",
+  "homepage": "https://github.com/dcarrionp-tm/TaskOrganizer#readme",
+  "bugs": {
+    "url": "https://github.com/dcarrionp-tm/TaskOrganizer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcarrionp-tm/TaskOrganizer.git"
+  },
+  "license": "ISC",
+  "author": "dcarrionp",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
