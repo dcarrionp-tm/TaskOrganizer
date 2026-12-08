@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Task List</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+
+<main class="container">
+    <h1>My Task List</h1>
+
+    <p>Add tasks and keep track of what you need to do.</p>
+
+    <form id="task-form">
+        <label for="task-input">New task</label>
+
+        <input
+                id="task-input"
+                type="text"
+                placeholder="For example: Finish ESLint presentation"
+        >
+
+        <button type="submit">Add task</button>
+    </form>
+
+    <h2>Tasks</h2>
+
+    <ul id="task-list"></ul>
+</main>
+
+</body>
+</html>
